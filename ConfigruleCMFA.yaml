@@ -48,20 +48,20 @@ proxies:
       headers:
         Host: id2-ray.ipservers.xyz
     udp: true
-  - name: AKUN2
-    server: quiz.int.vidio.com
+  - name: tester
+    server: quiz.vidio.com
     port: 443
     type: vless
-    uuid: 9cf9a9b0-2e2e-45bd-ac6f-5eaa44e30cfe
+    uuid: c356e9c3-6ef2-4ab9-bb07-c3f383c91037
     cipher: auto
     tls: true
     skip-cert-verify: true
-    servername: id1vless.ipservers.xyz
+    servername: nautica.zerostore.tech
     network: ws
     ws-opts:
-      path: /jagoanssh
+      path: /206.84.101.83-8443
       headers:
-        Host: id1vless.ipservers.xyz
+        Host: nautica.zerostore.tech
     udp: true
   - name: AKUN3
     server: quiz.int.vidio.com
@@ -86,7 +86,7 @@ proxy-groups:
     interval: 300
     proxies:
       - AKUN1
-      - AKUN2
+      - tester
       - AKUN3
 
   - name: MIX-X
@@ -95,7 +95,7 @@ proxy-groups:
     interval: 300
     proxies:
       - AKUN1
-      - AKUN2
+      - tester
       - AKUN3
       
   - name: IKLAN
@@ -167,3 +167,4 @@ rule-providers:
     type: file
     behavior: domain
     path: ./block.yaml  
+
